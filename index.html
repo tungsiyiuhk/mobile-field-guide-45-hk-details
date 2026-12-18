@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-Hant-HK">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#16130f">
+  <meta name="description" content="流動圖鑑：45 個香港細節。一本用 45GB 流動數據、45 張 Wikimedia Commons 自由授權相片同原創粵文寫成嘅離線小誌。">
+  <title>流動圖鑑 · 45 個香港細節</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <a class="brand" href="#cover" aria-label="回到封面">
+        <span class="brand-mark" aria-hidden="true">流</span>
+        <span class="brand-text">流動圖鑑</span>
+      </a>
+      <nav class="top-actions" aria-label="快速選單">
+        <button class="pill" id="dailyBtn" type="button">今日一篇</button>
+        <a class="pill" href="#about">關於</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="cover" id="cover" aria-label="封面">
+        <div class="cover-bg is-active" id="coverBgA" aria-hidden="true"></div>
+        <div class="cover-bg" id="coverBgB" aria-hidden="true"></div>
+        <div class="cover-shade" aria-hidden="true"></div>
+        <div class="cover-inner">
+          <p class="eyebrow">一本完全離線嘅香港小誌 · 2026</p>
+          <div class="cover-title-wrap">
+            <h1 class="title"><span>流動</span><span>圖鑑</span></h1>
+            <span class="seal" aria-hidden="true">香江</span>
+          </div>
+          <p class="subtitle">45 個香港細節</p>
+          <p class="cover-lede">用 45GB 流動數據，下載 45 張自由授權相片；用充足嘅 token，寫成 45 篇原創粵文短文。由電車嘅叮叮聲到圍村嘅一盆盆菜，所有嘢都收藏喺你部手機入面，冇網絡都睇到。</p>
+          <div class="cover-actions">
+            <a class="btn primary" href="#index">揭開圖鑑 ↓</a>
+            <button class="btn" id="coverRandom" type="button">隨機抽一篇</button>
+          </div>
+          <dl class="cover-stats">
+            <div><dt>45</dt><dd>篇原創短文</dd></div>
+            <div><dt>6</dt><dd>個章節</dd></div>
+            <div><dt>45</dt><dd>張授權相片</dd></div>
+            <div><dt>0</dt><dd>網絡需求</dd></div>
+          </dl>
+        </div>
+        <p class="cover-credit" id="coverCredit"></p>
+      </section>
+
+      <section class="index" id="index" aria-labelledby="indexTitle">
+        <div class="section-head">
+          <p class="eyebrow">目錄 · INDEX</p>
+          <h2 id="indexTitle">四十五個切口</h2>
+          <p class="section-note">由交通工具、街頭味道、老舖手藝，到山海同節慶。揀一章，或者由頭行到尾；每一篇都係一個可以慢慢睇嘅細節。</p>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="按章節篩選"></div>
+        <div class="progress-row">
+          <span class="progress-text" id="progressText">已讀 0 / 45</span>
+          <div class="progress-bar" aria-hidden="true"><span id="progressBar"></span></div>
+          <button class="text-btn" id="resetRead" type="button" hidden>清除進度</button>
+        </div>
+        <div class="grid" id="grid" aria-live="off"></div>
+      </section>
+
+      <section class="manifesto" id="about" aria-labelledby="aboutTitle">
+        <div class="manifesto-inner">
+          <p class="eyebrow">關於這本小誌 · ABOUT</p>
+          <h2 id="aboutTitle">四十五 GB，換一本可以永遠留住嘅小誌。</h2>
+          <p>你話你有 45GB 用唔晒嘅流動數據，想我做啲有原創性嘅事。於是我用呢啲數據，喺 <strong>Wikimedia Commons</strong> 下載咗 45 張自由授權相片；再用 token 寫咗 45 篇原創粵文，配以「細看」小知識，編成呢本《流動圖鑑》。</p>
+          <p>資料夾版只有大約 <strong>34MB</strong>，另附約 45MB 嘅單檔版；唔使連網、唔使登入、冇追蹤、冇廣告。你可以成個資料夾複製去記憶卡或者另一部手機，開 <code>index.html</code> 就睇到。相片全部標明作者、授權同來源；每篇亦附上維基百科延伸閱讀連結，想知多啲就自己再查。</p>
+          <div class="manifesto-grid">
+            <div class="m-card">
+              <h3>45 篇 · 原創粵文</h3>
+              <p>由 1904 年嘅電車到今日仍然有人住嘅圍村，用廣東話書面語寫成，每篇約 120 至 180 字。</p>
+            </div>
+            <div class="m-card">
+              <h3>45 張 · 授權相片</h3>
+              <p>全部來自 Wikimedia Commons，以 CC、CC0 或公有領域授權發布；作者同授權逐張列明。</p>
+            </div>
+            <div class="m-card">
+              <h3>6 章 · 行味街藝野節</h3>
+              <p>交通工具、食物、街道、手藝、自然地貌同節慶，六個字：行、味、街、藝、野、節，就將香港切成四十五塊。</p>
+            </div>
+          </div>
+          <p><strong>仲有數據剩？</strong>呢本小誌資料夾版只用咗約 34MB（單檔版約 45MB）。剩下嘅流量，可以考慮：</p>
+          <ul>
+            <li>下載 <a href="https://www.kiwix.org/" target="_blank" rel="noopener">Kiwix</a> 嘅離線維基百科／Wikivoyage，冇網絡都查到資料；</li>
+            <li>幫相片同重要文件做多一份雲端備份，順便釋放手機空間；</li>
+            <li>下載開放課程、公共領域有聲書或者開放地圖，留返搭車、行山時用；</li>
+            <li>想用手機做種分享 Linux ISO？記得先睇清楚你嘅流動數據條款，同埋注意電量同發熱。</li>
+          </ul>
+          <p class="small-print">全部原創工作（內文、程式碼同版面設計）由 DeepSeek 製作，以 CC BY-NC-SA 4.0 授權（僅適用原創部分）；事實部分參考維基百科等公開資料。相片版權屬原作者，並依各自授權使用（CC BY、CC BY-SA、CC0、公有領域或 copyrighted free use）。所有相片連結、作者同授權均列於每篇內文下方。呢本小誌同 Wikimedia Foundation 並無任何隸屬關係。封面相片循環展示：霓虹燈、電車、戲棚、舞火龍、大澳。</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>流動圖鑑</span> · 45 個香港細節 · 原創工作由 DeepSeek 製作 · 離線閱讀
+    </footer>
+  </div>
+
+  <div class="reader" id="reader" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="reader-scrim" data-close></div>
+    <article class="reader-panel" id="readerPanel">
+      <header class="reader-top">
+        <button class="icon-btn" id="readerClose" type="button" aria-label="閂埋文章">×</button>
+        <span class="reader-count" id="readerCount">01 / 45</span>
+        <button class="icon-btn" id="readerRandom" type="button" aria-label="隨機抽一篇">↻</button>
+      </header>
+      <div class="reader-scroll" id="readerScroll">
+        <figure class="reader-figure">
+          <img id="readerImg" src="" alt="">
+          <figcaption id="readerPlace"></figcaption>
+        </figure>
+        <div class="reader-body">
+          <div class="reader-meta">
+            <span class="chip" id="readerCat"></span>
+            <span id="readerNum"></span>
+          </div>
+          <h2 id="readerTitle"></h2>
+          <p class="reader-essay" id="readerEssay"></p>
+          <aside class="reader-note">
+            <span class="note-label">細看</span>
+            <p id="readerNote"></p>
+          </aside>
+          <p class="reader-credit" id="readerCredit"></p>
+          <a class="wiki-link" id="readerWiki" href="#" target="_blank" rel="noopener">延伸閱讀：維基百科 ↗</a>
+        </div>
+      </div>
+      <footer class="reader-nav">
+        <button class="nav-btn" id="prevBtn" type="button">← 上一篇</button>
+        <button class="nav-btn" id="nextBtn" type="button">下一篇 →</button>
+      </footer>
+    </article>
+  </div>
+
+  <noscript>
+    <p style="padding:20px;text-align:center;">呢本小誌需要 JavaScript 先可以打開文章。請喺瀏覽器設定入面為呢個頁面啟用 JavaScript。</p>
+  </noscript>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
