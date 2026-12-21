@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tungsiyiuhk.github.io/mobile-field-guide-45-hk-details/sitemap.xml
